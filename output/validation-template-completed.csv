@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 160 supplied rows parse successfully; 160 accepted and 0 rejected.,160 accepted; 0 rejected; total 160.,PASS,evidence/normal-run.txt and tests/test_parser.py
+T02,Missing input file,Parser raises FileNotFoundError and logs INPUT_MISSING.,FileNotFoundError raised for a non-existent input path.,PASS,tests/test_parser.py::test_t02_missing_input
+T03,Constraint violation,A row with quantity 0 is rejected; rejection reason is recorded.,0 accepted; 1 rejected; reason: quantity must be greater than 0.,PASS,tests/test_parser.py::test_t03_constraint_violation

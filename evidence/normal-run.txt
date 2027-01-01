@@ -1,0 +1,3 @@
+Completed: 160 accepted, 0 rejected.
+Accepted rows: 160
+Rejected rows: 0
